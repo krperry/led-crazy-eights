@@ -1,0 +1,4 @@
+Welcome to LED Crazy Eights! Match the suit or the number, keep your eights
+for later, and be the first with empty hands.
+
+An eight! Which suit will it be?
