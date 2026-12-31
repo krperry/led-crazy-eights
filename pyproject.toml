@@ -1,6 +1,6 @@
 [project]
 name = "led-crazy-eights"
-version = "1.1.0"
+version = "1.2.0"
 description = "The card game Crazy Eights with cards of light, for blind and sighted players"
 license = "MIT"
 requires-python = ">=3.10"
